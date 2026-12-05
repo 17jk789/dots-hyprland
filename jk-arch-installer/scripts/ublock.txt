@@ -2,7 +2,7 @@ Ublock +listen:
 
 - https://gitlab.com/DandelionSprout/adfilt/-/raw/master/LegitimateURLShortener.txt
 - https://raw.githubusercontent.com/yokoffing/filterlists/main/block_third_party_fonts.txt
-- https://badblock.celenity.dev/abp/unsafe.txt
+- https://badblock.celenity.dev/abp/unsafe.txt, kann bei allen listen ausgeschatet werden.
 - full: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt (medium: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt (https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.medium.txt) mini: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt (https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.mini.txt))
 - Plus-Version: https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist.txt (basic: https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt)
 - https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt
@@ -15,7 +15,7 @@ Ublock +listen:
 - https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/dga7.txt
 - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
 - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adguard/dns-rebind-protection.txt
-- Sehr restriktiv (Kann legitime Kurzlinks blockieren.): https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/urlshortener.txt
+- Sehr restriktiv (Kann legitime Kurzlinks blockieren.): https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/urlshortener.txt, dann aber https://gitlab.com/DandelionSprout/adfilt/-/raw/master/LegitimateURLShortener.txt aus.
 
 ||doubleclick.net^$important
 ||google-analytics.com^$important
