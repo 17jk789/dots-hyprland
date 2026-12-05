@@ -4,8 +4,7 @@ Ublock +listen:
 - https://raw.githubusercontent.com/yokoffing/filterlists/main/block_third_party_fonts.txt
 - https://badblock.celenity.dev/abp/unsafe.txt
 - full: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt (medium: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt (https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.medium.txt) mini: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt (https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/tif.mini.txt))
-- https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt
-- https://phishing.army/download/phishing-army-adblock.txt
+- Plus-Version: https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist.txt (basic: https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-basic.txt)
 - https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Dandelion%20Sprout's%20Anti-Malware%20List.txt
 - https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/hoster.txt
 - https://raw.githubusercontent.com/yokoffing/filterlists/main/click2load.txt
@@ -14,6 +13,9 @@ Ublock +listen:
 - https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/adblock/spam-tlds-ublock.txt
 - https://filters.adtidy.org/extension/ublock/filters/3.txt
 - https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/dga7.txt
+- https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
+- https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adguard/dns-rebind-protection.txt
+- Sehr restriktiv (Kann legitime Kurzlinks blockieren.): https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/urlshortener.txt
 
 ||doubleclick.net^$important
 ||google-analytics.com^$important
